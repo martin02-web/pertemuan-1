@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  background-color: #f0f2f5;
+  color: #1a1a1a;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 60px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.main-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.category {
+  font-size: 13px;
+  font-weight: bold;
+  color: #888;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: 38px;
+  color: #000033;
+  margin: 15px 0;
+  font-weight: 800;
+}
+
+.author {
+  font-size: 15px;
+  color: #444;
+}
+
+.table-of-contents {
+  margin-bottom: 40px;
+}
+
+.table-of-contents ol {
+  margin-left: 25px;
+}
+
+.table-of-contents a {
+  color: #2b6cb0;
+  text-decoration: none;
+}
+
+.table-of-contents a:hover {
+  text-decoration: underline;
+}
+
+h2 {
+  font-size: 26px;
+  margin: 35px 0 15px 0;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 8px;
+}
+
+p {
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.dropcap {
+  float: left;
+  font-size: 50px;
+  line-height: 50px;
+  font-weight: bold;
+  padding-right: 12px;
+  color: #000;
+}
+
+.citation {
+  font-size: 14px;
+  color: #718096;
+  text-align: left;
+  margin-top: -10px;
+}
+
+em {
+  font-style: italic;
+}
